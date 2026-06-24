@@ -57,8 +57,8 @@ The project covers the complete pipeline:
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/SKumar9696/next_word_prediction-LSTM.git
+cd next_word_prediction-LSTM
 ```
 
 Install dependencies:
